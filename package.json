@@ -1,0 +1,25 @@
+{
+  "name": "pbr-orm-packer",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript PBR texture channel packer & unpacker for glTF/Unreal/Godot ORM and Unity HDRP/URP Mask Maps",
+  "type": "module",
+  "main": "./src/orm-packer.ts",
+  "license": "MIT",
+  "homepage": "https://almighty.you/pbr-texture-previewer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/pbr-orm-packer.git"
+  },
+  "keywords": [
+    "pbr",
+    "orm",
+    "gltf",
+    "threejs",
+    "babylonjs",
+    "unity",
+    "hdrp",
+    "unreal",
+    "godot",
+    "textures"
+  ]
+}
